@@ -20,6 +20,7 @@ SDA的变换只能在SCL为0时进行变化（除了起始和停止），一开�
 ![20260128164210](https://raw.githubusercontent.com/Wudinghui/blogImage/main/20260128164210.png)
 
 ## 仿真测试
+
 ![20260128164508](https://raw.githubusercontent.com/Wudinghui/blogImage/main/20260128164508.png)
 
 由于数据的写入需要时间（5ms）因此左边三次是写入，读出不需要时间等待，右边为读出

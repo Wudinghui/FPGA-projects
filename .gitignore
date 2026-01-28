@@ -1,23 +1,26 @@
-# ignore ModelSim generated files and directories (temp files and so on)
-[_@]*
+# 完全忽略 doc 文件夹
+doc/
 
-# ignore compilation output of ModelSim
-*.mti
-*.dat
-*.dbs
-*.psm
-*.bak
-*.cmp
-*.jpg
-*.html
-*.bsf
+# 先忽略整个 sim 文件夹
+sim/
+# 再用 ! 例外规则，只保留 .v 源文件
+!sim/*.v
+!sim/**/*.v
 
-# ignore simulation output of ModelSim
-wlf*
+# 忽略 Vivado 相关文件
+prj/
+*.xpr
+*.hw
+*.runs/
+*.sim/
+*.cache/
+*.jou
+*.log
+.Xil/
+
+# 忽略 ModelSim 其他仿真文件（除了 .v）
+*.do
 *.wlf
-*.vstf
-*.ucdb
-cov*/
-transcript*
-sc_dpiheader.h
-vsim.dbg
+*.vcd
+transcript
+modelsim.ini
