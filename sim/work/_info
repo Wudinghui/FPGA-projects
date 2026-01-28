@@ -1,0 +1,165 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dF:/xlinix/xlinix_project/e2prom/sim
+T_opt
+!s110 1769589837
+VfEahA_dBc0Jhn5hOja`kl1
+04 13 4 work tb_top_e2prom fast 0
+=1-bceca007f76b-6979cc46-24d-77ac
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+ve2prom_rw
+Z2 !s110 1769589824
+!i10b 1
+!s100 Z]:Bkcg:;aB:??iBA]?XP2
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IA[`S;_1oMM4aM3XFJM2mI0
+R0
+w1769521016
+8F://xlinix/xlinix_project/e2prom/dut/e2prom_rw.v
+FF://xlinix/xlinix_project/e2prom/dut/e2prom_rw.v
+!i122 0
+L0 1 85
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1769589824.000000
+Z7 !s107 F://xlinix/xlinix_project/e2prom/sim/tb_top_e2prom.v|F://xlinix/xlinix_project/e2prom/sim/EEPROM_AT24C64.v|F://xlinix/xlinix_project/e2prom/dut/top_e2prom.v|F://xlinix/xlinix_project/e2prom/dut/rw_result_led.v|F://xlinix/xlinix_project/e2prom/dut/i2c_dri.v|F://xlinix/xlinix_project/e2prom/dut/e2prom_rw.v|
+Z8 !s90 -reportprogress|300|-work|work|-O0|F://xlinix/xlinix_project/e2prom/dut/e2prom_rw.v|F://xlinix/xlinix_project/e2prom/dut/i2c_dri.v|F://xlinix/xlinix_project/e2prom/dut/rw_result_led.v|F://xlinix/xlinix_project/e2prom/dut/top_e2prom.v|F://xlinix/xlinix_project/e2prom/sim/EEPROM_AT24C64.v|F://xlinix/xlinix_project/e2prom/sim/tb_top_e2prom.v|
+!s101 -O0
+!i113 0
+Z9 o-work work -O0 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vEEPROM_AT24C64
+R2
+!i10b 1
+!s100 8bEB:k_2GaEcAFXBMj_;j1
+R3
+IBBI?7?6OcCE60S0_<EQO]2
+R0
+w1717913081
+8F://xlinix/xlinix_project/e2prom/sim/EEPROM_AT24C64.v
+FF://xlinix/xlinix_project/e2prom/sim/EEPROM_AT24C64.v
+!i122 0
+L0 3 161
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!s101 -O0
+!i113 0
+R9
+R1
+n@e@e@p@r@o@m_@a@t24@c64
+vi2c_dri
+R2
+!i10b 1
+!s100 `Sg[X;YP4YObRSm5coE_10
+R3
+IH]04WljoLH]iE`]oP:h_83
+R0
+w1769520435
+8F://xlinix/xlinix_project/e2prom/dut/i2c_dri.v
+FF://xlinix/xlinix_project/e2prom/dut/i2c_dri.v
+!i122 0
+L0 1 492
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!s101 -O0
+!i113 0
+R9
+R1
+vrw_result_led
+R2
+!i10b 1
+!s100 4VPI;gBdl2QY75m4TSDEZ0
+R3
+I`n1Lg80cVNUI6zABVlnDi0
+R0
+w1769506134
+8F://xlinix/xlinix_project/e2prom/dut/rw_result_led.v
+FF://xlinix/xlinix_project/e2prom/dut/rw_result_led.v
+!i122 0
+L0 1 49
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!s101 -O0
+!i113 0
+R9
+R1
+vtb_top_e2prom
+R2
+!i10b 1
+!s100 ]Iddd1m_g:ZeX<6A8e6CZ0
+R3
+IiDSNIBB>7I9XZ_eljMldc2
+R0
+w1769512670
+8F://xlinix/xlinix_project/e2prom/sim/tb_top_e2prom.v
+FF://xlinix/xlinix_project/e2prom/sim/tb_top_e2prom.v
+!i122 0
+L0 3 33
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!s101 -O0
+!i113 0
+R9
+R1
+vtop_e2prom
+R2
+!i10b 1
+!s100 3Y`=mV@?QNnVz<5IG^@a50
+R3
+IcGo_@zXKG[3zENU@`MIOm1
+R0
+w1769521961
+8F://xlinix/xlinix_project/e2prom/dut/top_e2prom.v
+FF://xlinix/xlinix_project/e2prom/dut/top_e2prom.v
+!i122 0
+L0 1 92
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!s101 -O0
+!i113 0
+R9
+R1
