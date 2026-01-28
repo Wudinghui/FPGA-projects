@@ -7,7 +7,7 @@ sim/
 !sim/*.v
 !sim/**/*.v
 
-# 忽略 Vivado 相关文件
+# 忽略 Vivado 相关文件1
 prj/
 *.xpr
 *.hw
