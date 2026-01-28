@@ -1,0 +1,331 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Jan 28 16:27:21 2026
+# Process ID: 24852
+# Current directory: F:/xlinix/xlinix_project/e2prom/prj/e2prom.runs/synth_1
+# Command line: vivado.exe -log top_e2prom.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_e2prom.tcl
+# Log file: F:/xlinix/xlinix_project/e2prom/prj/e2prom.runs/synth_1/top_e2prom.vds
+# Journal file: F:/xlinix/xlinix_project/e2prom/prj/e2prom.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source top_e2prom.tcl -notrace
+Command: synth_design -top top_e2prom -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 27332
+WARNING: [Synth 8-2507] parameter declaration becomes local in e2prom_rw with formal parameter declaration list [F:/xlinix/xlinix_project/e2prom/dut/e2prom_rw.v:18]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1139.496 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_e2prom' [F:/xlinix/xlinix_project/e2prom/dut/top_e2prom.v:1]
+	Parameter CLK_FREQ bound to: 29'b00010111110101111000010000000 
+	Parameter I2C_FERQ bound to: 18'b111101000010010000 
+	Parameter SLAVE_ADDR bound to: 7'b1010000 
+	Parameter L_TIME bound to: 17'b11110100001001000 
+	Parameter MAX_BYTE bound to: 16'b0000000000000011 
+INFO: [Synth 8-6157] synthesizing module 'e2prom_rw' [F:/xlinix/xlinix_project/e2prom/dut/e2prom_rw.v:1]
+	Parameter MAX_BYTE bound to: 16'b0000000000000011 
+	Parameter WR_CLK_TIME bound to: 14'b01001110001000 
+INFO: [Synth 8-6155] done synthesizing module 'e2prom_rw' (1#1) [F:/xlinix/xlinix_project/e2prom/dut/e2prom_rw.v:1]
+INFO: [Synth 8-6157] synthesizing module 'i2c_dri' [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:1]
+	Parameter CLK_FREQ bound to: 29'b00010111110101111000010000000 
+	Parameter I2C_FERQ bound to: 18'b111101000010010000 
+	Parameter SLAVE_ADDR bound to: 7'b1010000 
+	Parameter st_idle bound to: 8'b00000001 
+	Parameter st_sladdr bound to: 8'b00000010 
+	Parameter st_addr16 bound to: 8'b00000100 
+	Parameter st_addr8 bound to: 8'b00001000 
+	Parameter st_data_wr bound to: 8'b00010000 
+	Parameter st_addr_rd bound to: 8'b00100000 
+	Parameter st_data_rd bound to: 8'b01000000 
+	Parameter st_stop bound to: 8'b10000000 
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:186]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:231]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:277]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:323]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:369]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:419]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:475]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:170]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_dri' (2#1) [F:/xlinix/xlinix_project/e2prom/dut/i2c_dri.v:1]
+INFO: [Synth 8-6157] synthesizing module 'rw_result_led' [F:/xlinix/xlinix_project/e2prom/dut/rw_result_led.v:1]
+	Parameter L_TIME bound to: 17'b11110100001001000 
+INFO: [Synth 8-6155] done synthesizing module 'rw_result_led' (3#1) [F:/xlinix/xlinix_project/e2prom/dut/rw_result_led.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'top_e2prom' (4#1) [F:/xlinix/xlinix_project/e2prom/dut/top_e2prom.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 1186.449 ; gain = 46.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 1206.379 ; gain = 66.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 1206.379 ; gain = 66.883
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1206.379 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [F:/xlinix/xlinix_project/e2prom/prj/e2prom.srcs/constrs_1/new/e2prom.xdc]
+Finished Parsing XDC File [F:/xlinix/xlinix_project/e2prom/prj/e2prom.srcs/constrs_1/new/e2prom.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [F:/xlinix/xlinix_project/e2prom/prj/e2prom.srcs/constrs_1/new/e2prom.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_e2prom_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_e2prom_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1329.578 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1329.578 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'flow_cnt_reg' in module 'e2prom_rw'
+INFO: [Synth 8-802] inferred FSM for state register 'cur_state_reg' in module 'i2c_dri'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+                 iSTATE2 |                               01 |                               10
+                 iSTATE0 |                               10 |                               11
+                 iSTATE1 |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'flow_cnt_reg' using encoding 'sequential' in module 'e2prom_rw'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                 st_idle |                         00000001 |                         00000001
+               st_sladdr |                         00000010 |                         00000010
+               st_addr16 |                         00000100 |                         00000100
+                st_addr8 |                         00001000 |                         00001000
+              st_addr_rd |                         00100000 |                         00100000
+              st_data_rd |                         01000000 |                         01000000
+              st_data_wr |                         00010000 |                         00010000
+                 st_stop |                         10000000 |                         10000000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'cur_state_reg' in module 'i2c_dri'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 2     
+	   2 Input   15 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 3     
+	               15 Bit    Registers := 1     
+	                8 Bit    Registers := 4     
+	                7 Bit    Registers := 1     
+	                1 Bit    Registers := 14    
++---Muxes : 
+	   2 Input   17 Bit        Muxes := 1     
+	   4 Input   16 Bit        Muxes := 1     
+	   2 Input   15 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	  22 Input    8 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 4     
+	   9 Input    8 Bit        Muxes := 2     
+	  31 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 6     
+	  29 Input    7 Bit        Muxes := 1     
+	  33 Input    7 Bit        Muxes := 1     
+	  22 Input    7 Bit        Muxes := 1     
+	   6 Input    7 Bit        Muxes := 1     
+	   9 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 3     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 34    
+	   3 Input    1 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 7     
+	  31 Input    1 Bit        Muxes := 7     
+	  29 Input    1 Bit        Muxes := 7     
+	  22 Input    1 Bit        Muxes := 6     
+	   6 Input    1 Bit        Muxes := 5     
+	  33 Input    1 Bit        Muxes := 5     
+	   9 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:09 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping	Report
++------------+-------------------+---------------+----------------+
+|Module Name | RTL Object        | Depth x Width | Implemented As | 
++------------+-------------------+---------------+----------------+
+|i2c_dri     | scl               | 64x1          | LUT            | 
+|i2c_dri     | scl               | 64x1          | LUT            | 
+|i2c_dri     | sda_out           | 64x1          | LUT            | 
+|top_e2prom  | u_i2c_dri/scl     | 64x1          | LUT            | 
+|top_e2prom  | u_i2c_dri/scl     | 64x1          | LUT            | 
+|top_e2prom  | u_i2c_dri/sda_out | 64x1          | LUT            | 
++------------+-------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     2|
+|2     |CARRY4 |    16|
+|3     |LUT1   |     5|
+|4     |LUT2   |    58|
+|5     |LUT3   |    34|
+|6     |LUT4   |    28|
+|7     |LUT5   |    33|
+|8     |LUT6   |    58|
+|9     |FDCE   |   140|
+|10    |FDPE   |     3|
+|11    |IBUF   |     2|
+|12    |IOBUF  |     1|
+|13    |OBUF   |     2|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:06 ; elapsed = 00:00:14 . Memory (MB): peak = 1329.578 ; gain = 66.883
+Synthesis Optimization Complete : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.578 ; gain = 190.082
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1329.578 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 17 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1329.578 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instance 
+
+INFO: [Common 17-83] Releasing license: Synthesis
+35 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:20 . Memory (MB): peak = 1329.578 ; gain = 190.082
+INFO: [Common 17-1381] The checkpoint 'F:/xlinix/xlinix_project/e2prom/prj/e2prom.runs/synth_1/top_e2prom.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_e2prom_utilization_synth.rpt -pb top_e2prom_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jan 28 16:27:47 2026...
